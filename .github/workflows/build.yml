@@ -139,7 +139,7 @@ jobs:
       - uses: DavidAnson/markdownlint-cli2-action@v25
         with:
           globs: "**/*.md"
-      - uses: crate-ci/typos@v1.52.2
+      - uses: crate-ci/typos@v1.53.0
 
   dependabot:
     # Auto-merge is refused while any check is pending, so wait for all of them, not just the required ones.
